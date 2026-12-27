@@ -1,11 +1,11 @@
 <img src="earlygo.png" width="76" alt="EarlyGo">
 
-# EarlyGo
+# EarlyGo · Freight document and payment review
 **AI-Assisted Freight Revenue Recovery**
 
-[Русский](README.ru.md) · [Product website](https://early-go.ru/) · [Discuss licensing](https://early-go.ru/#eg-annual)
+[Русский](README.ru.md) · [Product website](https://early-go.ru/) · [Try three examples on Hugging Face](https://huggingface.co/spaces/Early-Go/earlygo-freight-review) · [Annual licenses](https://early-go.ru/#eg-annual)
 
-EarlyGo helps a billing specialist review the paperwork for one road shipment and identify a possible short payment. The specialist confirms the facts before calculation and decides whether to contact the customer. The current service is designed for Russian freight documents.
+EarlyGo helps road carriers compare freight documents with payments received. A billing specialist can check the agreed rate, payment deadline and possible detention charges for one shipment. The specialist confirms the facts before calculation and decides whether to contact the customer. The current service is designed for Russian freight documents.
 
 ## One example
 A carrier agreed to RUB 80,000 and received RUB 75,000. The team also confirms three extra hours of waiting at RUB 1,500 per hour. The amount to check is RUB 9,500. The example is synthetic. A discrepancy does not establish a debt or guarantee recovery.
